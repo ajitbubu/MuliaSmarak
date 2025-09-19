@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepage -->
+  <url>
+    <loc>https://muliasmarak.org/en</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od"/>
+  </url>
+  
+  <!-- About Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/about</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/about"/>
+  </url>
+  
+
+  <!-- Scholarships Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/scholarships</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/scholarships"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/scholarships"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/scholarships"/>
+  </url>
+  
+  <!-- Apply Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/apply</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/apply"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/apply"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/apply"/>
+  </url>
+  
+  <!-- Blog Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/blog</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/blog"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/blog"/>
+  </url>
+  
+  <!-- Alumni Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/alumni</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/alumni"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/alumni"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/alumni"/>
+  </url>
+  
+  <!-- Contact Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/contact</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/contact"/>
+  </url>
+  
+  <!-- Success Stories Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/success-stories</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/success-stories"/>
+  </url>
+  
+  <!-- Donate Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/donate</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/donate"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/donate"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/donate"/>
+  </url>
+  
+  <!-- Awards Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/awards</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/awards"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/awards"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/awards"/>
+  </url>
+  
+  <!-- Media Page -->
+  <url>
+    <loc>https://muliasmarak.org/en/media</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muliasmarak.org/en/media"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://muliasmarak.org/hi/media"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://muliasmarak.org/od/media"/>
+  </url>
+</urlset>
